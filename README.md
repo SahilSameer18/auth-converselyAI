@@ -36,7 +36,7 @@ Before running this application, ensure you have the following installed:
 
 #### PostgreSQL
 1. Open your PostgreSQL terminal (psql) or a tool like pgAdmin.
-2. Create a new database named `task_manager`:
+2. Create a new database named `taskdb`:
    ```sql
    CREATE DATABASE task_manager;
    ```
@@ -44,7 +44,7 @@ Before running this application, ensure you have the following installed:
 
 #### MongoDB
 1. Ensure your MongoDB service is running.
-2. No manual database creation is required; MongoDB will create the `task_manager` database automatically when data is first written.
+2. No manual database creation is required; MongoDB will create the `taskdb` database automatically when data is first written.
 
 ### 2. Environment Configuration
 The project uses a `.env` file for configuration. Ensure the following variables are set:
@@ -52,7 +52,7 @@ The project uses a `.env` file for configuration. Ensure the following variables
 ```env
 PORT=3000
 PG_URL=postgresql://<username>:<password>@localhost:5432/taskdb
-MONGODB_URI=mongodb://localhost:27017/task_manager
+MONGODB_URI=mongodb://localhost:27017/taskdb
 JWT_SECRET=your_super_secure_random_string
 ```
 *(Replace `<username>` and `<password>` with your PostgreSQL credentials.)*
